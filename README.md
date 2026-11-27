@@ -1,1 +1,1 @@
-# justsideai
+# justside-AI
